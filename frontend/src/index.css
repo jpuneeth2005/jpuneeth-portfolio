@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f8fafc;
+    --bg-surface: rgba(255, 255, 255, 0.86);
+    --bg-surface-solid: #ffffff;
+    --text-primary: #0f172a;
+    --text-muted: #475569;
+    --border-hud: rgba(15, 23, 42, 0.12);
+    --accent-cyan: #0891b2;
+    --accent-gold: #d97706;
+    --grid-line: rgba(15, 23, 42, 0.04);
+  }
+
+  html.dark {
+    --bg-primary: #070b14;
+    --bg-surface: rgba(13, 20, 36, 0.72);
+    --bg-surface-solid: #0d1424;
+    --text-primary: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-hud: rgba(34, 211, 238, 0.18);
+    --accent-cyan: #22d3ee;
+    --accent-gold: #f59e0b;
+    --grid-line: rgba(34, 211, 238, 0.035);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 48px 48px;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+}
+
+/* Command Showroom chamfered/notched HUD card */
+.hud-card {
+  position: relative;
+  background: var(--bg-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-hud);
+  clip-path: polygon(
+    0 14px,
+    14px 0,
+    100% 0,
+    100% calc(100% - 14px),
+    calc(100% - 14px) 100%,
+    0 100%
+  );
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hud-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent-cyan), transparent);
+  pointer-events: none;
+}
+
+.hud-card-hover:hover {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 12px 32px -12px rgba(34, 211, 238, 0.18);
+}
+
+.hud-chip {
+  clip-path: polygon(
+    0 6px,
+    6px 0,
+    100% 0,
+    100% calc(100% - 6px),
+    calc(100% - 6px) 100%,
+    0 100%
+  );
+}
+
+/* Respect reduced motion across all transitions and animations */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

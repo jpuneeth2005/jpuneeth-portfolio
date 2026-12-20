@@ -1,0 +1,48 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1624 >> stream
+BT
+/F1 11 Tf
+50 760 Td
+15 TL
+(J PUNEETH - FULL-STACK DEVELOPER & ISE STUDENT) Tj
+T* (Bengaluru, India | jpuneeth.dev@gmail.com | github.com/jpuneeth-dev) Tj
+T* (----------------------------------------------------------------------) Tj
+T* (EDUCATION) Tj
+T* (Sir M. Visvesvaraya Institute of Technology \(Sir MVIT\), Bengaluru) Tj
+T* (B.E. Information Science & Engineering \(VTU 2022 Scheme, 5th Sem\)) Tj
+T* (SGPAs \(Sem 1-3\): 8.65 / 8.90 / 8.76) Tj
+T* (----------------------------------------------------------------------) Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Frontend: React.js, Tailwind CSS, JavaScript, HTML5, CSS3, Framer Motion, GSAP) Tj
+T* (Backend: Node.js, Express.js, REST APIs, SSE, MongoDB Atlas, PostgreSQL) Tj
+T* (Languages & Core: C++, Java, C, Python, Data Structures & Algorithms, Git) Tj
+T* (Tools & AI: VS Code, Vercel, Render, OpenAI API, Zod, Brevo API) Tj
+T* (----------------------------------------------------------------------) Tj
+T* (KEY PROJECTS) Tj
+T* (1. Shop-Mate - AI-Powered E-Commerce Platform \(120+ products, JARVIS AI, SSE\)) Tj
+T* (2. SmartFin - Full-Stack Fintech Web App \(Node.js, Express, EJS, MongoDB\)) Tj
+T* (3. Multimodal Disease Diagnosis - Python ML pipeline \(preprocess.py\)) Tj
+T* (4. AI/ML Competition Solution - 4-week ML workflow \(solution.ipynb\)) Tj
+T* (----------------------------------------------------------------------) Tj
+T* (MILESTONES) Tj
+T* (Dec 2026: Innovista 3.0 Exhibition - Shop-Mate Presentation \(Sir MVIT\)) Tj
+T* (Nov 2026: Technical Certification & SmartFin Internship Build) Tj
+T* (Jun 2026: 4-Week AI/ML Competition & Biomedical ML Project) Tj
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001917 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1987
+%%EOF
